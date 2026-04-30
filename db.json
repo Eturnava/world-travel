@@ -1,0 +1,111 @@
+{
+  "trips": [
+    {
+      "name": "Trip!",
+      "countries": [
+        {
+          "flags": {
+            "png": "https://flagcdn.com/w320/ao.png",
+            "svg": "https://flagcdn.com/ao.svg",
+            "alt": "The flag of Angola features two equal horizontal bands of red and black, with a yellow emblem at its centre. This emblem consists of a five-pointed star within the hoist-side facing half of a cogwheel that is crossed on its lower end by a machete."
+          },
+          "name": {
+            "common": "Angola",
+            "official": "Republic of Angola",
+            "nativeName": {
+              "por": {
+                "official": "República de Angola",
+                "common": "Angola"
+              }
+            }
+          }
+        },
+        {
+          "flags": {
+            "png": "https://flagcdn.com/w320/ar.png",
+            "svg": "https://flagcdn.com/ar.svg",
+            "alt": "The flag of Argentina features three equal horizontal bands of light blue, white and light blue. A brown-edged golden sun is centered in the white band."
+          },
+          "name": {
+            "common": "Argentina",
+            "official": "Argentine Republic",
+            "nativeName": {
+              "grn": {
+                "official": "Argentine Republic",
+                "common": "Argentina"
+              },
+              "spa": {
+                "official": "República Argentina",
+                "common": "Argentina"
+              }
+            }
+          }
+        },
+        {
+          "flags": {
+            "png": "https://flagcdn.com/w320/au.png",
+            "svg": "https://flagcdn.com/au.svg",
+            "alt": "The flag of Australia has a dark blue field. It features the flag of the United Kingdom — the Union Jack — in the canton, beneath which is a large white seven-pointed star. A representation of the Southern Cross constellation, made up of one small five-pointed and four larger seven-pointed white stars, is situated on the fly side of the field."
+          },
+          "name": {
+            "common": "Australia",
+            "official": "Commonwealth of Australia",
+            "nativeName": {
+              "eng": {
+                "official": "Commonwealth of Australia",
+                "common": "Australia"
+              }
+            }
+          }
+        }
+      ],
+      "createdAt": "2026-04-30T17:49:38.824Z",
+      "id": 1
+    },
+    {
+      "name": "the second trip",
+      "countries": [
+        {
+          "flags": {
+            "png": "https://flagcdn.com/w320/au.png",
+            "svg": "https://flagcdn.com/au.svg",
+            "alt": "The flag of Australia has a dark blue field. It features the flag of the United Kingdom — the Union Jack — in the canton, beneath which is a large white seven-pointed star. A representation of the Southern Cross constellation, made up of one small five-pointed and four larger seven-pointed white stars, is situated on the fly side of the field."
+          },
+          "name": {
+            "common": "Australia",
+            "official": "Commonwealth of Australia",
+            "nativeName": {
+              "eng": {
+                "official": "Commonwealth of Australia",
+                "common": "Australia"
+              }
+            }
+          }
+        },
+        {
+          "flags": {
+            "png": "https://flagcdn.com/w320/ar.png",
+            "svg": "https://flagcdn.com/ar.svg",
+            "alt": "The flag of Argentina features three equal horizontal bands of light blue, white and light blue. A brown-edged golden sun is centered in the white band."
+          },
+          "name": {
+            "common": "Argentina",
+            "official": "Argentine Republic",
+            "nativeName": {
+              "grn": {
+                "official": "Argentine Republic",
+                "common": "Argentina"
+              },
+              "spa": {
+                "official": "República Argentina",
+                "common": "Argentina"
+              }
+            }
+          }
+        }
+      ],
+      "createdAt": "2026-04-30T17:51:04.700Z",
+      "id": 2
+    }
+  ]
+}
